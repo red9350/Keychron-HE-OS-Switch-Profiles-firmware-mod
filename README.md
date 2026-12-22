@@ -1,7 +1,7 @@
-# K10 HE: Mac/Win switch selects the gamepad profile and controller recognition
+# Keychron HE: Mac/Win switch selects the gamepad profile and controller recognition
 
-A firmware mod for the **Keychron K10 HE** and
-[Keychron's QMK firmware](https://github.com/Keychron/qmk_firmware) (or similar keychron keyboards).
+A firmware mod for **Keychron HE boards** and
+[Keychron's QMK firmware](https://github.com/Keychron/qmk_firmware).
 
 When you flip the Mac/Win switch:
 
