@@ -170,7 +170,7 @@ cp -r keychron gamepadswitch
 cp /path/to/os_switch_profile gamepadswitch/
 ```
 
-To combine it with my other firmware mods (lock-light and HE calibration guard), put all the `.c` files in
+To combine it with my other firmware mods ([Lock light](https://github.com/red9350/Keychron-Lock-Indicator-firmware-mod) and [HE Calibration guard](https://github.com/red9350/Keychron-HE-Calibration-Guard-firmware-mod)), put all the `.c` files in
 one keymap folder and list them in a single `rules.mk` containing:
 
 ```make
